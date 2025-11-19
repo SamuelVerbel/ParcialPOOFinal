@@ -1,0 +1,21 @@
+INFORME DEL PARCIAL DE JAVA AVANZADO
+
+Autor: [Samuel Javier Avilez Avilez ]
+
+
+1. OBJETIVO DEL PROYECTO:
+Simular un Sistema de Dispositivos Inteligentes utilizando los principios de Programación Orientada a Objetos (POO) en Java, con énfasis en la Abstracción, Herencia y Polimorfismo.
+
+2. ARQUITECTURA (POO):
+
+A. ABSTRACCIÓN Y HERENCIA:
+Se define la clase base abstracta 'SmartDevice'. Esta clase obliga a todos los dispositivos a tener un 'id', un 'nombre' y a implementar los métodos básicos de 'encender()', 'apagar()' y 'mostrarEstado()'.
+
+B. POLIMORFISMO:
+Las clases hijas ('SmartLight', 'SmartThermostat', 'SmartCamera') extienden 'SmartDevice' e implementan sus propios comportamientos (brillo, temperatura, resolución) y sobrescriben los métodos abstractos. Esto permite que el Controlador Central maneje todos los dispositivos de manera uniforme.
+
+3. FUNCIONALIDAD PRINCIPAL:
+
+La clase 'ControladorCentral' es el núcleo del sistema.
+- Utiliza una lista (ArrayList) de tipo 'SmartDevice' para almacenar cualquier tipo de dispositivo (Luz, Termostato, Cámara).
+- Implementa un menú interactivo basado en la clase Scanner, permitiendo al usuario crear, listar, encender/apagar y configurar dispositivos específicos en tiempo real desde la consola.
